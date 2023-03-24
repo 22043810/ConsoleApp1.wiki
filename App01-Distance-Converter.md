@@ -37,7 +37,7 @@ This app can use the fact that 1.0 miles contains 1609.34 metres
 
 [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
 
-[App03: Student Marks](https://[github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page](https://github.com/22043810/App03-/tree/master/ConsoleAppProject/App03))
+[App03: Student Marks](https://github.com/22043810/App03-/blob/master/ConsoleAppProject/App03/StudentGrades.cs)
 
 [App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
 
