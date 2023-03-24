@@ -1,5 +1,5 @@
-### ## Wiki Home Page: Mustafa Akram
-## Student ID: 22043810
+### Wiki Home Page: Mustafa Akram
+### Student ID: 22043810
 
 
 ## Course: BSc Data Science
