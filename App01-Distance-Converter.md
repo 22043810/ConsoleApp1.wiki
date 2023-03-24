@@ -1,46 +1,36 @@
-### Wiki Home Page: Mustafa Akram
-### Student ID: 22043810
-
-
-## Course: BSc Data Science
-
-Due to the rapid advancement in the Technology industry a huge amount of Data is used and stored by the companies so the curiosity to understand the process of data lead me to study Data Science.
-
-CO453 Lesson : Mon 10:00 Derek
-
-Description
+## Description
 This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example it will convert a distance measured in miles into the same distance measured in feet.
 
-User Requirements
-Basic Features (45%)
-The application should:-
+## User Requirements
 
-Output a heading with the name of the application and the name of the programmer.
-Input any valid distance measured in miles
-Convert that distance into feet
-Output the equivalent distance in feet
-Input a distance in feet and convert it to miles
-Input a distance in miles and convert it to metres
+### Basic and Advanced Features 
+The Application should:
+1. Output a heading with the name of the application and the name of the programmer.
+2. Input any valid distance measured in miles
+3. Convert that distance into feet
+4. Output the equivalent distance in feet
+5. Input a distance in feet and convert it to miles
+6. Input a distance in miles and convert it to metres
+7. Prompt the user to select which unit to convert from (Miles, Feet or Metres)
+8. Prompt the user to select which unit to convert to (Miles, feet or Metres)
+9. Convert the from distance entered into the to distance using the selected units.
+10. Output the distance in the to distance units.
+11. Output an error message when an invalid distance is entered
+12. Output an error message when an invalid unit choice is entered
+
 The input and output should accept numbers that include the decimal point.
 This app can use the fact that 1.0 miles is exactly 5280 feet.
 This app can use the fact that 1.0 miles contains 1609.34 metres
 
-Advanced Features (75%)
-To develop these advanced features the whole application needs to be refactored and needs to make use of a static library class in order to avoid a serious amount of code duplication.
 
-The Application should:
+## Required Screen Shots
+### Screen Shot 1
+<img width="364" alt="Screenshot 2023-03-24 015106" src="https://user-images.githubusercontent.com/114679789/227404198-9eebdab8-7a20-4334-aa97-31c7280c2a2a.png">
 
-Prompt the user to select which unit to convert from (Miles, Feet or Metres)
-Prompt the user to select which unit to convert to (Miles, feet or Metres)
-Convert the from distance entered into the to distance using the selected units.
-Output the distance in the to distance units.
-Output an error message when an invalid distance is entered
-Output an error message when an invalid unit choice is entered
-Outstanding Features (>=85%)
-Only one of the the following features is required to achieve an outstanding application
+### Screen Shot 2
+<img width="375" alt="Screenshot 2023-03-24 022441" src="https://user-images.githubusercontent.com/114679789/227408494-3ab2f9b0-d4c9-4357-b245-81615e4f8be1.png">
 
-A Mobile Phone App version of the distance converter or
-A console version that offers a choice of at least 6 different units of length
+
 
 
 [App01: Distance Converter](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
