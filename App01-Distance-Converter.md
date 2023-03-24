@@ -1,8 +1,8 @@
-Wiki Home Page: Mustafa Akram
-Student ID: 22043810
+## Wiki Home Page: Mustafa Akram
+## Student ID: 22043810
 
 
-Course: BSc Data Science
+## Course: BSc Data Science
 
 Due to the rapid advancement in the Technology industry a huge amount of Data is used and stored by the companies so the curiosity to understand the process of data lead me to study Data Science.
 
